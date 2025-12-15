@@ -1,0 +1,126 @@
+body {
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border: 1px solid #D4AF37;
+    border-radius: 8px;
+}
+
+h1, h2, h3 {
+    color: #D4AF37;
+}
+
+a {
+    color: #D4AF37;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.button, button, input[type="submit"] {
+    background-color: #D4AF37;
+    color: #000000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.button:hover, button:hover, input[type="submit"]:hover {
+    background-color: #c09d2e;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #D4AF37;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #D4AF37;
+    background-color: #333;
+    color: #fff;
+}
+
+.list-group {
+    list-style: none;
+    padding: 0;
+}
+
+.list-group-item {
+    background-color: #222;
+    border: 1px solid #D4AF37;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.calendar {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.calendar th, .calendar td {
+    border: 1px solid #D4AF37;
+    padding: 10px;
+    text-align: center;
+}
+
+.calendar th {
+    color: #D4AF37;
+}
+
+.calendar .day-number {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.calendar .gold-dot {
+    width: 10px;
+    height: 10px;
+    background-color: #D4AF37;
+    border-radius: 50%;
+    margin: 5px auto 0;
+}
+
+.slots a {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 5px;
+    background-color: #333;
+    border: 1px solid #D4AF37;
+    border-radius: 4px;
+}
+
+.slots a.available {
+    background-color: #D4AF37;
+    color: #000;
+}
+
+.slots a.available:hover {
+    background-color: #c09d2e;
+}
